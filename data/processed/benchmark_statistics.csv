@@ -1,0 +1,8 @@
+benchmark,num_cells,num_macros,num_nets,num_pins,chip_size_x_um,chip_size_y_um,row_height_top_um,row_height_bottom_um,max_utilization_top,max_utilization_bottom,bonding_terminal_x_um,bonding_terminal_pitch_um
+Case2,13901,6,19547,44463,23000,19000,33,33,0.8,0.8,92,92
+Case2h1,13901,6,19547,44463,34450,25000,33,48,0.8,0.8,92,92
+Case2h2,13901,6,19547,44463,34650,25000,33,48,0.8,0.8,92,92
+Case3,124231,34,164429,367153,40391,41394,33,48,0.8,0.8,56,56
+Case3h,124231,34,164429,367153,52386,42390,36,48,0.8,0.8,58,58
+Case4,740211,32,758860,2661553,75815,129160,92,115,0.8,0.8,54,54
+Case4h,740211,32,758860,2661553,45489,77496,55,69,0.8,0.8,32,32

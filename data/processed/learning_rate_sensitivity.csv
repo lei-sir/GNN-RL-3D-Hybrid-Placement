@@ -1,0 +1,4 @@
+benchmark,learning_rate,macro_hpwl_um,final_hpwl_um,num_hbt
+Case3h,1e-4,21058.5,121678155,8511
+Case3h,2e-4,18099.6,119280571,8381
+Case3h,5e-4,23584.4,122485486,8220

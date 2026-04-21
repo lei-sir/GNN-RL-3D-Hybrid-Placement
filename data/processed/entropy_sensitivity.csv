@@ -1,0 +1,4 @@
+benchmark,entropy_coefficient,macro_hpwl_um,final_hpwl_um,num_hbt
+Case3h,0.01,18099.6,119280571,8381
+Case3h,0.03,21522.9,123654417,8610
+Case3h,0.05,26254.1,130255959,8041

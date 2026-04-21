@@ -1,0 +1,3 @@
+benchmark,method,macro_hpwl_um,macro_hpwl_change_pct,final_hpwl_um,final_hpwl_change_pct,num_hbt,hbt_change_pct,downstream_placer
+Case3,Simulated annealing,245321,11.79,115950173,12.58,13817,20.01,Oxho-3D
+Case3,Proposed method,219439,0.0,102993581,0.0,11513,0.0,Oxho-3D
